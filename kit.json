@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kirby-forgotten-land-switch-toolkit",
+  "name": "Kirby and the Forgotten Land Co-op Kit",
+  "system": "Nintendo Switch",
+  "edition": "USA v1.0",
+  "mode": "2-4 players explore Waddle Dee town together",
+  "requirements": "Kirby and the Forgotten Land USA v1.0 ROM, Nintendo Switch emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/kirby-forgotten-land-switch-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
